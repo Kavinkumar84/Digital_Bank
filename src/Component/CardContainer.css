@@ -1,0 +1,23 @@
+.Register_container img{
+    width: 60%;
+    height: 60%;
+}
+.Card_Container{
+    margin: 40px;
+}
+.Register_container {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    text-align: center;
+}
+.card_txt1{
+    font-size: 25px;
+    font-weight: 800;
+}
+.card_txt2{
+    font-size: 20px;
+    font-weight: 300;
+}
