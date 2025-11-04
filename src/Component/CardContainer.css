@@ -1,23 +1,31 @@
 .Register_container img{
-    width: 60%;
-    height: 60%;
+    max-width: 40%;
+    max-height: 40%;
 }
 .Card_Container{
     margin: 40px;
+    margin-top: 70px;
 }
 .Register_container {
     /* border: 2px solid red; */
     display: flex;
     flex-direction: column;
     justify-content: center;
-    /* align-items: center; */
+    align-items: center;
     text-align: center;
+    margin-bottom: 30px;
+    /* margin-top: 30px; */
 }
 .card_txt1{
-    font-size: 25px;
+    font-size: 15px;
     font-weight: 800;
 }
 .card_txt2{
-    font-size: 20px;
-    font-weight: 300;
+    font-size: 12px;
+    font-weight: 600;
+}
+@media (max-width: 520px) {
+    .Card_Container{
+        
+    }
 }

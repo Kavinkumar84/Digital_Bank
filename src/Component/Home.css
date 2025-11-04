@@ -1,114 +1,131 @@
-.Home{
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.Home {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
-.Home_container{
-    padding-top: 40px;
-    /* border: 2px solid red; */
-    height: 100%;
-    width: 90%;
+.Home_container {
+  padding-top: 40px;
+  /* border: 2px solid red; */
+  height: 100%;
+  width: 90%;
 }
-.Home_Left{
-    /* border: 2px solid black; */
-    display: flex;
-    flex-direction: column;
-    gap: 35px;
+.Home_Left {
+  /* border: 2px solid black; */
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
 }
-.Header{
-    position: fixed;
-    width: 100%;
-    height: 60px;
-    background-color: rgb(43, 42, 42);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-left: 30px;
-    padding-right: 30px;
-    z-index: 10;
+.Header {
+  position: fixed;
+  width: 100%;
+  height: 60px;
+  background-color: rgb(43, 42, 42);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  z-index: 10;
 }
-.logo{
-    color: #87E64B;
-    font-size: 24px;
-    display: flex;
-    /* justify-content: center; */
-    align-items: center;
+.logo {
+  color: #87e64b;
+  font-size: 24px;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
 }
-.logo_name{
-    color: rgb(255, 255, 255);
-    font-weight: 800;
+.logo_name {
+  color: rgb(255, 255, 255);
+  font-weight: 800;
 }
-.logo_name2{
-    color: rgb(255, 255, 255);
-    font-weight: 300;
+.logo_name2 {
+  color: rgb(255, 255, 255);
+  font-weight: 300;
 }
-.Buy_button{
-    width: 80px;
-    height: 35px;
-    background-color: #87E64B;
-    color: white;
-    font-size: 15px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 6px;
+.Buy_button {
+  width: 80px;
+  height: 35px;
+  background-color: #87e64b;
+  color: white;
+  font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
 }
-.Home_Txt1{
-    color: #8759F9;
-    font-size: 15px;
-    font-weight: 700;
+.Home_Txt1 {
+  color: #8759f9;
+  font-size: 15px;
+  font-weight: 700;
 }
-.Home_Txt2{
-    font-size: 45px;
-    font-weight: 800;
+.Home_Txt2 {
+  font-size: 45px;
+  font-weight: 800;
 }
-.Home_Txt3{
-    font-size: 20px;
+.Home_Txt3 {
+  font-size: 20px;
 }
-.Left_container_button{
-    display: flex;
-    gap: 30px;
+.Left_container_button {
+  display: flex;
+  gap: 30px;
 }
-.bttn1{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 200px;
-    height: 47px;
-    background-color: #559CE8;
-    border-radius: 6px;
+.bttn1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 47px;
+  background-color: #559ce8;
+  border-radius: 6px;
 }
-.bttn2{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 200px;
-    height: 47px;
-    border: 1px solid gray;
-    background-color: #ffffff;
-    color: #8759F9;
-    border-radius: 6px;
+.bttn2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 47px;
+  border: 1px solid gray;
+  background-color: #ffffff;
+  color: #8759f9;
+  border-radius: 6px;
 }
-.Home_Right{
-    padding-top: 100px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.Home_Right {
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.Card_img{
-    width: 100%;
-    height: 100%;
-    transform: rotate(20deg);
+.Card_img {
+  width: 100%;
+  height: 100%;
+  transform: rotate(20deg);
   transform-origin: center;
+}
+.card_slanting {
+  width: 450px;
+  height: 280px;
+  border: 1px solid grey;
+  background-color: whitesmoke;
+  transform: rotate(-10deg);
+  transform-origin: center;
+}
+@media (max-width: 520px) {
+  .Home_Right {
+    margin-left: 50%;
+  }
+}
+@media (max-width: 420px) {
+    .Home_Right {
+    margin-left: 50%;
+  }
+}
+@media (max-width: 320px) {
   
-}
-.card_slanting{
-    width: 450px;
-    height: 280px;
-    border: 1px solid grey;
-    transform: rotate(-10deg);
-  transform-origin: center;
+  
+  .Home_Right {
+    margin-left: 50%;
+  }
 }

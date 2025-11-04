@@ -9,21 +9,21 @@ const CardContainer = () => {
     <div className="CardContainer">
       <div className="Card_Container">
         <Row>
-          <Col lg={4}>
+          <Col lg={4} md={6}>
             <div className="Register_container">
               <img src={img1} alt="" />
               <div className="card_txt1">Register Account</div>
               <div className="card_txt2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
             </div>
           </Col>
-          <Col lg={4}>
+          <Col lg={4} md={6}>
             <div className="Register_container">
               <img src={img2} alt="" />
                <div className="card_txt1">Request a Card</div>
               <div className="card_txt2">Lorem ipsum dolor sit amet, consectetur adipiscing elit</div>
             </div>
           </Col>
-          <Col lg={4}>
+          <Col lg={4} md={6}>
             <div className="Register_container">
               <img src={img3} alt="" />
                <div className="card_txt1">We Delivery Card</div>

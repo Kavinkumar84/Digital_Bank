@@ -9,9 +9,11 @@ const Home = () => {
       <div className="Header">
         <div className="logo">
           <SiEnvato />
-          <div className="logo_name">Envato<span className="logo_name2">market</span></div>
+          <div className="logo_name">
+            Envato<span className="logo_name2">market</span>
+          </div>
         </div>
-            <div className="Buy_button">Buy Now</div>
+        <div className="Buy_button">Buy Now</div>
       </div>
       <br />
       <br />
@@ -19,11 +21,13 @@ const Home = () => {
       <div className="Home">
         <div className="Home_container">
           <Row>
-            <Col lg={6}>
+            <Col lg={6} md={12} sm={12}>
               <div className="Home_Left">
                 <div className="Home_Txt1">DIGITAL BANK & INVESTMENT</div>
                 <div className="Home_Txt2">
-                  Get Easy <span style={{color : "#8759F9"}}>Digital Transaction</span> & safe Investment{" "}
+                  Get Easy{" "}
+                  <span style={{ color: "#8759F9" }}>Digital Transaction</span>{" "}
+                  & safe Investment{" "}
                 </div>
                 <div className="Home_Txt3">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
@@ -31,20 +35,20 @@ const Home = () => {
                   leo.
                 </div>
                 <div className="Left_container_button">
-                    <div className="bttn1">Try It Now</div>
-                    <div className="bttn2">Learn More</div>
+                  <div className="bttn1">Try It Now</div>
+                  <div className="bttn2">Learn More</div>
                 </div>
               </div>
             </Col>
-            <Col lg={6}>
-            <div className="Home_Right">
+            <Col lg={6} md={12} sm={12}>
+              <div className="Home_Right">
                 <div className="card_slanting">
-                    <div className="Card_img" >
-                        <img src={cardImg} alt="" />
-                    </div>
+                  <div className="Card_img">
+                    <img src={cardImg} alt="" />
+                  </div>
                 </div>
-               
-                </div></Col>
+              </div>
+            </Col>
           </Row>
         </div>
       </div>
